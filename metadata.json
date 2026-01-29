@@ -1,0 +1,8 @@
+{
+  "name": "Queen Hair Beauty Center 2",
+  "description": "A premium salon web app featuring AI beauty try-on, booking, and bilingual support.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
